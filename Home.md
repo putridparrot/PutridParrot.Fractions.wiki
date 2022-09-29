@@ -6,7 +6,7 @@ The library is built on .NET (6.0 and upwards).
 
 _Note: Once INumber and .NET 7.0 is release I'll look at whether it's worth updating to user that interface._
 
-## Getting
+## Getting the Code
 
 As this is a very small and simple project, all code is available via the _main/master_ branch.
 
